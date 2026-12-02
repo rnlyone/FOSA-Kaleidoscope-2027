@@ -26,7 +26,7 @@ kaleidoscope into the sections About, Visit, Moments and Perform. Detailed infor
 folded until a visitor opens it, and two buttons lead to the Google Forms:
 
 - Reserve a free seat: <https://docs.google.com/forms/d/e/1FAIpQLScnq_7KdX7n0TUb3ejYYVlVX7Rb1DaBfD8H6RL7N6RVIiZ0eA/viewform>
-- Apply to perform (deadline 22 December 2026, 23:59): <https://docs.google.com/forms/d/e/1FAIpQLSf-Yb4Z6fFtThfv4eqUFXkcBd-k0pBupnIcVt54X3RXIHmTBQ/viewform>
+- Apply to perform (deadline 7 December 2026, 23:59): <https://docs.google.com/forms/d/e/1FAIpQLSf-Yb4Z6fFtThfv4eqUFXkcBd-k0pBupnIcVt54X3RXIHmTBQ/viewform>
 
 All motion respects `prefers-reduced-motion`.
 
